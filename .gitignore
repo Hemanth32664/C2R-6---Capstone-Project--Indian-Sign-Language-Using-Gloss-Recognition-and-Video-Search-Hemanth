@@ -1,6 +1,18 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Environment variables and secrets
 .env
+
+# Project data
 data/raw/
 data/interim/
 data/processed/
@@ -8,8 +20,14 @@ data/uploads/
 data/consented_uploads/
 data/consented_landmarks/
 data/*.db
-frontend/node_modules/
-# frontend/dist/ is shipped prebuilt so the app runs without Node.js
-results/
 data/previews/
 data/personal/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Keep prebuilt frontend/dist
+# frontend/dist/ is intentionally NOT ignored
+
+# Results
+results/
