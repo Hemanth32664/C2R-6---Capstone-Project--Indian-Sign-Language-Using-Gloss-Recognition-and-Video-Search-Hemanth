@@ -1,0 +1,17 @@
+video_id,dataset,source_url,local_path,landmark_path,signer_id,group_id,gloss,english_text,category,start_time,end_time,duration,fps,width,height,split,license,confidence
+PERS_7b92ac02ad,PERSONAL,,,data\processed\personal\PERS_7b92ac02ad.npy,TAN,TAN,HELLO,hello,,0.0,6.5,6.5,30.0,,,train,own recording (consented),1.0
+PERS_e863fb1157,PERSONAL,,,data\processed\personal\PERS_e863fb1157.npy,TAN,TAN,HELLO,hello,,0.0,6.57,6.57,30.0,,,train,own recording (consented),1.0
+PERS_cfb94ca96f,PERSONAL,,,data\processed\personal\PERS_cfb94ca96f.npy,TAN,TAN,HELLO,hello,,0.0,6.4,6.4,30.0,,,train,own recording (consented),1.0
+PERS_3fc300d7f3,PERSONAL,,,data\processed\personal\PERS_3fc300d7f3.npy,TAN,TAN,HELLO,hello,,0.0,6.43,6.43,30.0,,,train,own recording (consented),1.0
+PERS_113ea2c78a,PERSONAL,,,data\processed\personal\PERS_113ea2c78a.npy,TAN,TAN,HELLO,hello,,0.0,5.93,5.93,30.0,,,train,own recording (consented),1.0
+PERS_7135c269b6,PERSONAL,,,data\processed\personal\PERS_7135c269b6.npy,TAN,TAN,GOOD,good,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_66d06aa7f5,PERSONAL,,,data\processed\personal\PERS_66d06aa7f5.npy,TAN,TAN,GOOD,good,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_346f7a621d,PERSONAL,,,data\processed\personal\PERS_346f7a621d.npy,TAN,TAN,GOOD,good,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_2f91ed7bf4,PERSONAL,,,data\processed\personal\PERS_2f91ed7bf4.npy,TAN,TAN,GOOD,good,,0.0,5.13,5.13,30.0,,,train,own recording (consented),1.0
+PERS_24255a099c,PERSONAL,,,data\processed\personal\PERS_24255a099c.npy,TAN,TAN,GOOD,good,,0.0,4.8,4.8,30.0,,,train,own recording (consented),1.0
+PERS_e16e159de7,PERSONAL,,,data\processed\personal\PERS_e16e159de7.npy,TAN,TAN,GOOD,good,,0.0,4.8,4.8,30.0,,,train,own recording (consented),1.0
+PERS_9999105c41,PERSONAL,,,data\processed\personal\PERS_9999105c41.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.33,5.33,30.0,,,train,own recording (consented),1.0
+PERS_1124b83592,PERSONAL,,,data\processed\personal\PERS_1124b83592.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.7,5.7,30.0,,,train,own recording (consented),1.0
+PERS_32cb0cc1be,PERSONAL,,,data\processed\personal\PERS_32cb0cc1be.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.4,5.4,30.0,,,train,own recording (consented),1.0
+PERS_66b05e0c5a,PERSONAL,,,data\processed\personal\PERS_66b05e0c5a.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.57,5.57,30.0,,,train,own recording (consented),1.0
+PERS_80cfdc697b,PERSONAL,,,data\processed\personal\PERS_80cfdc697b.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.33,5.33,30.0,,,train,own recording (consented),1.0

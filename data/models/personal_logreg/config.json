@@ -1,0 +1,13 @@
+{
+  "model": "logreg",
+  "model_kwargs": {},
+  "n_classes": 3,
+  "num_frames": 32,
+  "feature_dim": 225,
+  "created": "2026-11-24T05:18:37.609086+00:00",
+  "videos_csv": "C:\\Users\\tanis\\Documents\\Capfixed final\\LANG70_app_fixed\\LANG70\\data\\metadata\\personal_train.csv",
+  "datasets": [
+    "PERSONAL"
+  ],
+  "split_mode": "personal"
+}

@@ -1,0 +1,2 @@
+pose_landmarker_full.task and hand_landmarker.task are Google MediaPipe models (Apache License 2.0),
+https://ai.google.dev/edge/mediapipe . Re-download any time with: python scripts/download_mediapipe_models.py

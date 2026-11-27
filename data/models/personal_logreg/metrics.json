@@ -1,0 +1,44 @@
+{
+  "model": "logreg",
+  "split_mode": "personal",
+  "warning": "PERSONAL MODEL - same-signer evaluation, not signer-independent",
+  "test": {
+    "n": 3,
+    "top1_accuracy": 1.0,
+    "top5_accuracy": 1.0,
+    "top1_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "ece": 0.0
+  },
+  "test_ece_before_calibration": 0.032737588655465645,
+  "val": {
+    "n": 3,
+    "top1_accuracy": 1.0,
+    "top5_accuracy": 1.0,
+    "top1_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "ece": 1.2612133559741778e-13
+  },
+  "temperature": 0.04978726166211064,
+  "per_signer_test_accuracy": {
+    "LANG": 1.0,
+    "TAN": 1.0
+  },
+  "resources": {
+    "train_seconds": 0.73,
+    "latency_ms_per_clip": 0.35,
+    "model_mb": 0.042
+  },
+  "n_classes": 3,
+  "seed": 42
+}

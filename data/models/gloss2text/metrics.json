@@ -1,0 +1,17 @@
+{
+  "test_loss": 1.3641225099563599,
+  "test_bleu": 27.758722287015978,
+  "test_chrf": 57.83548619792621,
+  "test_runtime": 12.9397,
+  "test_samples_per_second": 46.369,
+  "test_steps_per_second": 2.937,
+  "epoch": 3.0,
+  "refs_n": 42,
+  "refs_chrF_model": 64.07,
+  "refs_chrF_rules": 90.5,
+  "refs_exact_model": 0.3333,
+  "refs_exact_rules": 0.8571,
+  "prefer_over_rules": false,
+  "train_pairs": 20000,
+  "source": "isign_pairs.csv"
+}

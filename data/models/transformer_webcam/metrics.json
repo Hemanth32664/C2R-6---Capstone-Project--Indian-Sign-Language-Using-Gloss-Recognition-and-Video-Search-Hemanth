@@ -1,0 +1,37 @@
+{
+  "model": "transformer",
+  "split_mode": "official",
+  "warning": "OFFICIAL DATASET SPLIT - no signer IDs, so not signer-independent",
+  "test": {
+    "n": 768,
+    "top1_accuracy": 0.95703125,
+    "top5_accuracy": 0.9921875,
+    "top1_ci95": [
+      0.9427083333333334,
+      0.9713541666666666
+    ],
+    "macro_precision": 0.8693664398311655,
+    "macro_recall": 0.8728470111448835,
+    "macro_f1": 0.8649953515910963,
+    "ece": 0.03283842452613621
+  },
+  "val": {
+    "n": 375,
+    "top1_accuracy": 0.9573333333333334,
+    "top5_accuracy": 0.984,
+    "top1_ci95": [
+      0.9359333333333334,
+      0.976
+    ],
+    "macro_precision": 0.8725177304964539,
+    "macro_recall": 0.8741134751773049,
+    "macro_f1": 0.8679584599797366,
+    "ece": 0.019717825904386893
+  },
+  "temperature": 0.8308539859565811,
+  "n_classes": 94,
+  "resources": {
+    "train_seconds": 427.1
+  },
+  "note": "trained on full-body + simulated waist-up webcam views, lower body removed"
+}

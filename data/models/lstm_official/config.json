@@ -1,0 +1,9 @@
+{
+  "model": "lstm",
+  "model_kwargs": {},
+  "n_classes": 94,
+  "num_frames": 32,
+  "feature_dim": 225,
+  "created": "2026-10-17T15:22:44.996571+00:00",
+  "videos_csv": "data/metadata/videos.csv"
+}

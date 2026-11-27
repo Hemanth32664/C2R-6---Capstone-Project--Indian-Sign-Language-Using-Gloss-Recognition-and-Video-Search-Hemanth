@@ -1,0 +1,50 @@
+query,relevant_glosses,split,query_type
+book,BOOK,val,exact
+school,SCHOOL,val,exact
+doctor,DOCTOR,val,exact
+water,WATER,val,exact
+signs related to education,SCHOOL;TEACHER;STUDENT;BOOK;READ,val,semantic
+medical help,HOSPITAL;DOCTOR,val,semantic
+pets,DOG;CAT,val,semantic
+family,MOTHER;FATHER,val,semantic
+greetings,HELLO;THANK_YOU,val,semantic
+hungry,FOOD;EAT,val,semantic
+question words,WHERE;WHAT,val,semantic
+teacher,TEACHER,test,exact
+hospital,HOSPITAL,test,exact
+mother,MOTHER,test,exact
+thank you,THANK_YOU,test,exact
+पानी,WATER,test,multilingual
+పుస్తకం,BOOK,test,multilingual
+signs used at school,SCHOOL;TEACHER;STUDENT;BOOK;READ,test,semantic
+sick,HOSPITAL;DOCTOR,test,semantic
+animal,DOG;CAT,test,semantic
+parent,MOTHER;FATHER,test,semantic
+meal,FOOD;EAT,test,semantic
+home,HOUSE;MOTHER;FATHER,test,semantic
+study,SCHOOL;STUDENT;BOOK;READ;TEACHER,test,semantic
+hello,HELLO,val,exact
+good morning,GOOD_MORNING,val,exact
+thank you,THANK_YOU,test,exact
+how are you,HOW_ARE_YOU,test,exact
+greetings,HELLO;HOW_ARE_YOU;ALRIGHT;GOOD_MORNING;GOOD_AFTERNOON;GOOD_EVENING;GOOD_NIGHT;THANK_YOU;PLEASED,test,topic
+red,RED,val,exact
+colours,RED;GREEN;BLUE;YELLOW;BROWN;PINK;ORANGE;BLACK;WHITE;GREY;COLOUR,val,topic
+पीला,YELLOW,test,multilingual
+నలుపు,BLACK,test,multilingual
+animals,DOG;CAT;FISH;BIRD;COW;MOUSE;HORSE;ANIMAL,test,topic
+பசு,COW,test,multilingual
+ಕುದುರೆ,HORSE,val,multilingual
+family,MOTHER;FATHER;SON;DAUGHTER;PARENT;BABY;BROTHER;SISTER;FAMILY;GRANDFATHER;GRANDMOTHER;HUSBAND;WIFE,test,topic
+grandmother,GRANDMOTHER,test,exact
+भाई,BROTHER,test,multilingual
+king,KING,val,exact
+places,CITY;HOUSE;STREET_OR_ROAD;TRAIN_STATION;RESTAURANT;COURT;SCHOOL;OFFICE;UNIVERSITY;PARK;STORE_OR_SHOP;LIBRARY;HOSPITAL;TEMPLE;MARKET;INDIA;GROUND;BANK;LOCATION,val,topic
+bank,BANK,test,exact
+shop,STORE_OR_SHOP,test,exact
+மருத்துவமனை,HOSPITAL,test,multilingual
+ರೈಲು ನಿಲ್ದಾಣ,TRAIN_STATION,test,multilingual
+days of the week,SUNDAY;MONDAY;TUESDAY;WEDNESDAY;THURSDAY;FRIDAY;SATURDAY,test,topic
+monday,MONDAY,val,exact
+रात,NIGHT,test,multilingual
+tomorrow,TOMORROW,test,exact

@@ -1,0 +1,43 @@
+{
+  "model": "logreg",
+  "split_mode": "random",
+  "warning": "LEAKY RANDOM SPLIT - comparison only, not a valid result",
+  "test": {
+    "n": 279,
+    "top1_accuracy": 0.7526881720430108,
+    "top5_accuracy": 0.9283154121863799,
+    "top1_ci95": [
+      0.7060035842293907,
+      0.7992831541218638
+    ],
+    "macro_precision": 0.734853090172239,
+    "macro_recall": 0.7253546099290781,
+    "macro_f1": 0.7007898130238556,
+    "ece": 0.03716604122237138
+  },
+  "test_ece_before_calibration": 0.04929202394380248,
+  "val": {
+    "n": 269,
+    "top1_accuracy": 0.7397769516728625,
+    "top5_accuracy": 0.9405204460966543,
+    "top1_ci95": [
+      0.6877323420074349,
+      0.7881970260223047
+    ],
+    "macro_precision": 0.7176418439716311,
+    "macro_recall": 0.700582573454914,
+    "macro_f1": 0.6831124549209656,
+    "ece": 0.07946702201919588
+  },
+  "temperature": 1.06739180150469,
+  "per_signer_test_accuracy": {
+    "unknown": 0.7526881720430108
+  },
+  "resources": {
+    "train_seconds": 0.67,
+    "latency_ms_per_clip": 0.17,
+    "model_mb": 0.452
+  },
+  "n_classes": 94,
+  "seed": 42
+}

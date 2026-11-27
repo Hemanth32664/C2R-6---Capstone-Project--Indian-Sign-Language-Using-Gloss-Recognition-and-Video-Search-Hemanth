@@ -1,0 +1,14 @@
+{
+  "model": "transformer",
+  "model_kwargs": {},
+  "n_classes": 94,
+  "num_frames": 32,
+  "feature_dim": 225,
+  "datasets": [
+    "INCLUDE"
+  ],
+  "split_mode": "official",
+  "drop_lower_body": true,
+  "videos_csv": "data/metadata/videos.csv",
+  "created": "2026-11-23T21:37:38.769644+00:00"
+}

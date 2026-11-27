@@ -1,0 +1,253 @@
+video_id,dataset,source_url,local_path,landmark_path,signer_id,group_id,gloss,english_text,category,start_time,end_time,duration,fps,width,height,split,license,confidence
+PERS_7b92ac02ad,PERSONAL,,,data\processed\personal\PERS_7b92ac02ad.npy,TAN,TAN,HELLO,hello,,0.0,6.5,6.5,30.0,,,train,own recording (consented),1.0
+PERS_e863fb1157,PERSONAL,,,data\processed\personal\PERS_e863fb1157.npy,TAN,TAN,HELLO,hello,,0.0,6.57,6.57,30.0,,,train,own recording (consented),1.0
+PERS_cfb94ca96f,PERSONAL,,,data\processed\personal\PERS_cfb94ca96f.npy,TAN,TAN,HELLO,hello,,0.0,6.4,6.4,30.0,,,train,own recording (consented),1.0
+PERS_3fc300d7f3,PERSONAL,,,data\processed\personal\PERS_3fc300d7f3.npy,TAN,TAN,HELLO,hello,,0.0,6.43,6.43,30.0,,,train,own recording (consented),1.0
+PERS_113ea2c78a,PERSONAL,,,data\processed\personal\PERS_113ea2c78a.npy,TAN,TAN,HELLO,hello,,0.0,5.93,5.93,30.0,,,train,own recording (consented),1.0
+PERS_7135c269b6,PERSONAL,,,data\processed\personal\PERS_7135c269b6.npy,TAN,TAN,GOOD,good,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_66d06aa7f5,PERSONAL,,,data\processed\personal\PERS_66d06aa7f5.npy,TAN,TAN,GOOD,good,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_346f7a621d,PERSONAL,,,data\processed\personal\PERS_346f7a621d.npy,TAN,TAN,GOOD,good,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_2f91ed7bf4,PERSONAL,,,data\processed\personal\PERS_2f91ed7bf4.npy,TAN,TAN,GOOD,good,,0.0,5.13,5.13,30.0,,,train,own recording (consented),1.0
+PERS_24255a099c,PERSONAL,,,data\processed\personal\PERS_24255a099c.npy,TAN,TAN,GOOD,good,,0.0,4.8,4.8,30.0,,,train,own recording (consented),1.0
+PERS_e16e159de7,PERSONAL,,,data\processed\personal\PERS_e16e159de7.npy,TAN,TAN,GOOD,good,,0.0,4.8,4.8,30.0,,,train,own recording (consented),1.0
+PERS_9999105c41,PERSONAL,,,data\processed\personal\PERS_9999105c41.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.33,5.33,30.0,,,train,own recording (consented),1.0
+PERS_1124b83592,PERSONAL,,,data\processed\personal\PERS_1124b83592.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.7,5.7,30.0,,,train,own recording (consented),1.0
+PERS_32cb0cc1be,PERSONAL,,,data\processed\personal\PERS_32cb0cc1be.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.4,5.4,30.0,,,train,own recording (consented),1.0
+PERS_66b05e0c5a,PERSONAL,,,data\processed\personal\PERS_66b05e0c5a.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.57,5.57,30.0,,,train,own recording (consented),1.0
+PERS_80cfdc697b,PERSONAL,,,data\processed\personal\PERS_80cfdc697b.npy,LANG,LANG,THANK_YOU,thank you,,0.0,5.33,5.33,30.0,,,train,own recording (consented),1.0
+PERS_c5d70802e9,PERSONAL,,,data\processed\personal\PERS_c5d70802e9.npy,LANG,LANG,SORRY,sorry,,0.0,5.43,5.43,30.0,,,train,own recording (consented),1.0
+PERS_0e3e68367d,PERSONAL,,,data\processed\personal\PERS_0e3e68367d.npy,LANG,LANG,SORRY,sorry,,0.0,5.27,5.27,30.0,,,train,own recording (consented),1.0
+PERS_e1df336417,PERSONAL,,,data\processed\personal\PERS_e1df336417.npy,LANG,LANG,SORRY,sorry,,0.0,5.13,5.13,30.0,,,train,own recording (consented),1.0
+PERS_9c0fea2635,PERSONAL,,,data\processed\personal\PERS_9c0fea2635.npy,LANG,LANG,SORRY,sorry,,0.0,5.1,5.1,30.0,,,train,own recording (consented),1.0
+PERS_de4d3001f3,PERSONAL,,,data\processed\personal\PERS_de4d3001f3.npy,LANG,LANG,SORRY,sorry,,0.0,5.57,5.57,30.0,,,train,own recording (consented),1.0
+PERS_77fcd70ed0,PERSONAL,,,data\processed\personal\PERS_77fcd70ed0.npy,LANG,LANG,PLEASE,please,,0.0,3.83,3.83,30.0,,,train,own recording (consented),1.0
+PERS_96f677a150,PERSONAL,,,data\processed\personal\PERS_96f677a150.npy,LANG,LANG,PLEASE,please,,0.0,4.03,4.03,30.0,,,train,own recording (consented),1.0
+PERS_f6780300b7,PERSONAL,,,data\processed\personal\PERS_f6780300b7.npy,LANG,LANG,PLEASE,please,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_a24db8febc,PERSONAL,,,data\processed\personal\PERS_a24db8febc.npy,LANG,LANG,PLEASE,please,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_42d811690b,PERSONAL,,,data\processed\personal\PERS_42d811690b.npy,LANG,LANG,PLEASE,please,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_1fc781c36a,PERSONAL,,,data\processed\personal\PERS_1fc781c36a.npy,LANG,LANG,PLEASE,please,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_cc04cec0c7,PERSONAL,,,data\processed\personal\PERS_cc04cec0c7.npy,LANG,LANG,SORRY,sorry,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_2bbd86db36,PERSONAL,,,data\processed\personal\PERS_2bbd86db36.npy,LANG,LANG,HELLO,hello,,0.0,5.03,5.03,30.0,,,train,own recording (consented),1.0
+PERS_328ff3354a,PERSONAL,,,data\processed\personal\PERS_328ff3354a.npy,LANG,LANG,THANK_YOU,thank you,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_1842ba07ea,PERSONAL,,,data\processed\personal\PERS_1842ba07ea.npy,LANG,LANG,YES,yes,,0.0,4.97,4.97,30.0,,,train,own recording (consented),1.0
+PERS_a798376c3c,PERSONAL,,,data\processed\personal\PERS_a798376c3c.npy,LANG,LANG,YES,yes,,0.0,5.4,5.4,30.0,,,train,own recording (consented),1.0
+PERS_57546d117d,PERSONAL,,,data\processed\personal\PERS_57546d117d.npy,LANG,LANG,YES,yes,,0.0,5.07,5.07,30.0,,,train,own recording (consented),1.0
+PERS_576ad1645f,PERSONAL,,,data\processed\personal\PERS_576ad1645f.npy,LANG,LANG,YES,yes,,0.0,4.93,4.93,30.0,,,train,own recording (consented),1.0
+PERS_9e286cf7dd,PERSONAL,,,data\processed\personal\PERS_9e286cf7dd.npy,LANG,LANG,YES,yes,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_9e3e68cde7,PERSONAL,,,data\processed\personal\PERS_9e3e68cde7.npy,LANG,LANG,YES,yes,,0.0,5.03,5.03,30.0,,,train,own recording (consented),1.0
+PERS_3c06dfb115,PERSONAL,,,data\processed\personal\PERS_3c06dfb115.npy,LANG,LANG,NO,no,,0.0,5.27,5.27,30.0,,,train,own recording (consented),1.0
+PERS_87b04e59b7,PERSONAL,,,data\processed\personal\PERS_87b04e59b7.npy,LANG,LANG,NO,no,,0.0,5.43,5.43,30.0,,,train,own recording (consented),1.0
+PERS_12d8c657cf,PERSONAL,,,data\processed\personal\PERS_12d8c657cf.npy,LANG,LANG,NO,no,,0.0,1.63,1.63,30.0,,,train,own recording (consented),1.0
+PERS_8c4de36296,PERSONAL,,,data\processed\personal\PERS_8c4de36296.npy,LANG,LANG,NO,no,,0.0,2.5,2.5,30.0,,,train,own recording (consented),1.0
+PERS_311984b64c,PERSONAL,,,data\processed\personal\PERS_311984b64c.npy,LANG,LANG,NO,no,,0.0,2.43,2.43,30.0,,,train,own recording (consented),1.0
+PERS_0281a38a7d,PERSONAL,,,data\processed\personal\PERS_0281a38a7d.npy,LANG,LANG,NO,no,,0.0,2.4,2.4,30.0,,,train,own recording (consented),1.0
+PERS_5bd90b0a41,PERSONAL,,,data\processed\personal\PERS_5bd90b0a41.npy,LANG,LANG,BAD,bad,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_9b124f25b9,PERSONAL,,,data\processed\personal\PERS_9b124f25b9.npy,LANG,LANG,BAD,bad,,0.0,4.03,4.03,30.0,,,train,own recording (consented),1.0
+PERS_9a4b53dc60,PERSONAL,,,data\processed\personal\PERS_9a4b53dc60.npy,LANG,LANG,BAD,bad,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_d7979aafb1,PERSONAL,,,data\processed\personal\PERS_d7979aafb1.npy,LANG,LANG,BAD,bad,,0.0,4.43,4.43,30.0,,,train,own recording (consented),1.0
+PERS_99a5aa1e1c,PERSONAL,,,data\processed\personal\PERS_99a5aa1e1c.npy,LANG,LANG,BAD,bad,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_d7d961605a,PERSONAL,,,data\processed\personal\PERS_d7d961605a.npy,LANG,LANG,BAD,bad,,0.0,3.97,3.97,30.0,,,train,own recording (consented),1.0
+PERS_c1cd56c1d5,PERSONAL,,,data\processed\personal\PERS_c1cd56c1d5.npy,LANG,LANG,BAD,bad,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_900d15e75a,PERSONAL,,,data\processed\personal\PERS_900d15e75a.npy,LANG,LANG,HI,hi,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_47ea744e7c,PERSONAL,,,data\processed\personal\PERS_47ea744e7c.npy,LANG,LANG,HI,hi,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_9ff73396dd,PERSONAL,,,data\processed\personal\PERS_9ff73396dd.npy,LANG,LANG,HI,hi,,0.0,4.9,4.9,30.0,,,train,own recording (consented),1.0
+PERS_4a845fd673,PERSONAL,,,data\processed\personal\PERS_4a845fd673.npy,LANG,LANG,HI,hi,,0.0,4.6,4.6,30.0,,,train,own recording (consented),1.0
+PERS_fb9f9ea73b,PERSONAL,,,data\processed\personal\PERS_fb9f9ea73b.npy,LANG,LANG,HI,hi,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_4eae62de1b,PERSONAL,,,data\processed\personal\PERS_4eae62de1b.npy,LANG,LANG,HI,hi,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_de8d2282d9,PERSONAL,,,data\processed\personal\PERS_de8d2282d9.npy,LANG,LANG,NAMASTE,namaste,,0.0,5.07,5.07,30.0,,,train,own recording (consented),1.0
+PERS_48b0ae6376,PERSONAL,,,data\processed\personal\PERS_48b0ae6376.npy,LANG,LANG,NAMASTE,namaste,,0.0,5.17,5.17,30.0,,,train,own recording (consented),1.0
+PERS_aaa44df310,PERSONAL,,,data\processed\personal\PERS_aaa44df310.npy,LANG,LANG,NAMASTE,namaste,,0.0,4.93,4.93,30.0,,,train,own recording (consented),1.0
+PERS_f87d69af8d,PERSONAL,,,data\processed\personal\PERS_f87d69af8d.npy,LANG,LANG,NAMASTE,namaste,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_e0caa8f984,PERSONAL,,,data\processed\personal\PERS_e0caa8f984.npy,LANG,LANG,NAMASTE,namaste,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_5d1a55ec38,PERSONAL,,,data\processed\personal\PERS_5d1a55ec38.npy,LANG,LANG,NAMASTE,namaste,,0.0,4.83,4.83,30.0,,,train,own recording (consented),1.0
+PERS_be1796b5c0,PERSONAL,,,data\processed\personal\PERS_be1796b5c0.npy,LANG,LANG,WELCOME,welcome,,0.0,4.27,4.27,30.0,,,train,own recording (consented),1.0
+PERS_7c3f6ac2b6,PERSONAL,,,data\processed\personal\PERS_7c3f6ac2b6.npy,LANG,LANG,WELCOME,welcome,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_bf1c00c79c,PERSONAL,,,data\processed\personal\PERS_bf1c00c79c.npy,LANG,LANG,WELCOME,welcome,,0.0,4.53,4.53,30.0,,,train,own recording (consented),1.0
+PERS_b0db6b100c,PERSONAL,,,data\processed\personal\PERS_b0db6b100c.npy,LANG,LANG,WELCOME,welcome,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_07c8acf307,PERSONAL,,,data\processed\personal\PERS_07c8acf307.npy,LANG,LANG,WELCOME,welcome,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_377b27b1db,PERSONAL,,,data\processed\personal\PERS_377b27b1db.npy,LANG,LANG,WELCOME,welcome,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_ffe235af2e,PERSONAL,,,data\processed\personal\PERS_ffe235af2e.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,6.1,6.1,30.0,,,train,own recording (consented),1.0
+PERS_acc9f18430,PERSONAL,,,data\processed\personal\PERS_acc9f18430.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,5.77,5.77,30.0,,,train,own recording (consented),1.0
+PERS_aaab0ba6b3,PERSONAL,,,data\processed\personal\PERS_aaab0ba6b3.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,5.77,5.77,30.0,,,train,own recording (consented),1.0
+PERS_9c8c9e716a,PERSONAL,,,data\processed\personal\PERS_9c8c9e716a.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,5.77,5.77,30.0,,,train,own recording (consented),1.0
+PERS_83e63442c2,PERSONAL,,,data\processed\personal\PERS_83e63442c2.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,5.67,5.67,30.0,,,train,own recording (consented),1.0
+PERS_ae937eba64,PERSONAL,,,data\processed\personal\PERS_ae937eba64.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,5.03,5.03,30.0,,,train,own recording (consented),1.0
+PERS_3c67801063,PERSONAL,,,data\processed\personal\PERS_3c67801063.npy,LANG,LANG,OKAY,okay,,0.0,4.83,4.83,30.0,,,train,own recording (consented),1.0
+PERS_7ae861c2e3,PERSONAL,,,data\processed\personal\PERS_7ae861c2e3.npy,LANG,LANG,OKAY,okay,,0.0,4.7,4.7,30.0,,,train,own recording (consented),1.0
+PERS_5fc0964147,PERSONAL,,,data\processed\personal\PERS_5fc0964147.npy,LANG,LANG,OKAY,okay,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_dc07315ee4,PERSONAL,,,data\processed\personal\PERS_dc07315ee4.npy,LANG,LANG,OKAY,okay,,0.0,4.67,4.67,30.0,,,train,own recording (consented),1.0
+PERS_176619a7ab,PERSONAL,,,data\processed\personal\PERS_176619a7ab.npy,LANG,LANG,OKAY,okay,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_e29d522e5d,PERSONAL,,,data\processed\personal\PERS_e29d522e5d.npy,LANG,LANG,OKAY,okay,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_1731403f92,PERSONAL,,,data\processed\personal\PERS_1731403f92.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_0236b464c2,PERSONAL,,,data\processed\personal\PERS_0236b464c2.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_8ab29e4678,PERSONAL,,,data\processed\personal\PERS_8ab29e4678.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_667f3f2648,PERSONAL,,,data\processed\personal\PERS_667f3f2648.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_3bbf458320,PERSONAL,,,data\processed\personal\PERS_3bbf458320.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_5c1d2fb73f,PERSONAL,,,data\processed\personal\PERS_5c1d2fb73f.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_8bd832da22,PERSONAL,,,data\processed\personal\PERS_8bd832da22.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.0,4.0,30.0,,,train,own recording (consented),1.0
+PERS_dbbbff7b80,PERSONAL,,,data\processed\personal\PERS_dbbbff7b80.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_28af27b683,PERSONAL,,,data\processed\personal\PERS_28af27b683.npy,LANG,LANG,WHO_ARE_YOU,who are you,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_f7c6c25369,PERSONAL,,,data\processed\personal\PERS_f7c6c25369.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.27,4.27,30.0,,,train,own recording (consented),1.0
+PERS_eeddf2b094,PERSONAL,,,data\processed\personal\PERS_eeddf2b094.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_85b414c278,PERSONAL,,,data\processed\personal\PERS_85b414c278.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_a90eea4372,PERSONAL,,,data\processed\personal\PERS_a90eea4372.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_d30d1ba2f6,PERSONAL,,,data\processed\personal\PERS_d30d1ba2f6.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_5699b4ec00,PERSONAL,,,data\processed\personal\PERS_5699b4ec00.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.6,4.6,30.0,,,train,own recording (consented),1.0
+PERS_d3b7306132,PERSONAL,,,data\processed\personal\PERS_d3b7306132.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,5.03,5.03,30.0,,,train,own recording (consented),1.0
+PERS_10d68d4bfe,PERSONAL,,,data\processed\personal\PERS_10d68d4bfe.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,4.87,4.87,30.0,,,train,own recording (consented),1.0
+PERS_a6ecc363ba,PERSONAL,,,data\processed\personal\PERS_a6ecc363ba.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,5.13,5.13,30.0,,,train,own recording (consented),1.0
+PERS_af1b20eb70,PERSONAL,,,data\processed\personal\PERS_af1b20eb70.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,5.1,5.1,30.0,,,train,own recording (consented),1.0
+PERS_3a218e7a80,PERSONAL,,,data\processed\personal\PERS_3a218e7a80.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,4.97,4.97,30.0,,,train,own recording (consented),1.0
+PERS_80b26dc94f,PERSONAL,,,data\processed\personal\PERS_80b26dc94f.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,5.43,5.43,30.0,,,train,own recording (consented),1.0
+PERS_66fe182fb2,PERSONAL,,,data\processed\personal\PERS_66fe182fb2.npy,LANG,LANG,HOW_ARE_YOU,how are you,,0.0,5.1,5.1,30.0,,,train,own recording (consented),1.0
+PERS_16120457d1,PERSONAL,,,data\processed\personal\PERS_16120457d1.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_5a35d409ca,PERSONAL,,,data\processed\personal\PERS_5a35d409ca.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_7eec05f330,PERSONAL,,,data\processed\personal\PERS_7eec05f330.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_fa8e03f576,PERSONAL,,,data\processed\personal\PERS_fa8e03f576.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_8a72aea6cf,PERSONAL,,,data\processed\personal\PERS_8a72aea6cf.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_f542cb3bd9,PERSONAL,,,data\processed\personal\PERS_f542cb3bd9.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.43,4.43,30.0,,,train,own recording (consented),1.0
+PERS_b5497b9970,PERSONAL,,,data\processed\personal\PERS_b5497b9970.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.6,4.6,30.0,,,train,own recording (consented),1.0
+PERS_972c387b5d,PERSONAL,,,data\processed\personal\PERS_972c387b5d.npy,LANG,LANG,WHAT,what,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_10c3a98c1a,PERSONAL,,,data\processed\personal\PERS_10c3a98c1a.npy,LANG,LANG,WHAT,what,,0.0,4.77,4.77,30.0,,,train,own recording (consented),1.0
+PERS_2242d67445,PERSONAL,,,data\processed\personal\PERS_2242d67445.npy,LANG,LANG,WHAT,what,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_35e8d7747b,PERSONAL,,,data\processed\personal\PERS_35e8d7747b.npy,LANG,LANG,WHAT,what,,0.0,4.27,4.27,30.0,,,train,own recording (consented),1.0
+PERS_4a15be5cf8,PERSONAL,,,data\processed\personal\PERS_4a15be5cf8.npy,LANG,LANG,WHAT,what,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_7a67b156f9,PERSONAL,,,data\processed\personal\PERS_7a67b156f9.npy,LANG,LANG,WHAT,what,,0.0,4.33,4.33,30.0,,,train,own recording (consented),1.0
+PERS_6b1b09f0fe,PERSONAL,,,data\processed\personal\PERS_6b1b09f0fe.npy,LANG,LANG,WELCOME,welcome,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_519fcface9,PERSONAL,,,data\processed\personal\PERS_519fcface9.npy,LANG,LANG,WHAT,what,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_c6c15884ac,PERSONAL,,,data\processed\personal\PERS_c6c15884ac.npy,LANG,LANG,WHEN,when,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_3bd33444af,PERSONAL,,,data\processed\personal\PERS_3bd33444af.npy,LANG,LANG,WHEN,when,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_58e3b87fb5,PERSONAL,,,data\processed\personal\PERS_58e3b87fb5.npy,LANG,LANG,WHEN,when,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_1df99faac2,PERSONAL,,,data\processed\personal\PERS_1df99faac2.npy,LANG,LANG,WHEN,when,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_64834f44a1,PERSONAL,,,data\processed\personal\PERS_64834f44a1.npy,LANG,LANG,WHEN,when,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_73d3a802d9,PERSONAL,,,data\processed\personal\PERS_73d3a802d9.npy,LANG,LANG,WHEN,when,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_920ae8ceb1,PERSONAL,,,data\processed\personal\PERS_920ae8ceb1.npy,LANG,LANG,WHEN,when,,0.0,4.53,4.53,30.0,,,train,own recording (consented),1.0
+PERS_33d0227ecd,PERSONAL,,,data\processed\personal\PERS_33d0227ecd.npy,LANG,LANG,WHICH,which,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_5c16cd7d20,PERSONAL,,,data\processed\personal\PERS_5c16cd7d20.npy,LANG,LANG,WHICH,which,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_deb06c0b0d,PERSONAL,,,data\processed\personal\PERS_deb06c0b0d.npy,LANG,LANG,WHICH,which,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_b5f6e8aeab,PERSONAL,,,data\processed\personal\PERS_b5f6e8aeab.npy,LANG,LANG,WHICH,which,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_8a787bdf23,PERSONAL,,,data\processed\personal\PERS_8a787bdf23.npy,LANG,LANG,WHICH,which,,0.0,3.97,3.97,30.0,,,train,own recording (consented),1.0
+PERS_0a7e486132,PERSONAL,,,data\processed\personal\PERS_0a7e486132.npy,LANG,LANG,WHICH,which,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_d837f7f006,PERSONAL,,,data\processed\personal\PERS_d837f7f006.npy,LANG,LANG,WHICH,which,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_6fe1402301,PERSONAL,,,data\processed\personal\PERS_6fe1402301.npy,LANG,LANG,WHO,who,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_b18ed57b7b,PERSONAL,,,data\processed\personal\PERS_b18ed57b7b.npy,LANG,LANG,WHO,who,,0.0,4.67,4.67,30.0,,,train,own recording (consented),1.0
+PERS_10b978528a,PERSONAL,,,data\processed\personal\PERS_10b978528a.npy,LANG,LANG,WHO,who,,0.0,4.43,4.43,30.0,,,train,own recording (consented),1.0
+PERS_1db0626121,PERSONAL,,,data\processed\personal\PERS_1db0626121.npy,LANG,LANG,WHO,who,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_1bda39bfe3,PERSONAL,,,data\processed\personal\PERS_1bda39bfe3.npy,LANG,LANG,WHO,who,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_9cc8b76338,PERSONAL,,,data\processed\personal\PERS_9cc8b76338.npy,LANG,LANG,WHO,who,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_c33d49f8e9,PERSONAL,,,data\processed\personal\PERS_c33d49f8e9.npy,LANG,LANG,WHO,who,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_c8cab97c03,PERSONAL,,,data\processed\personal\PERS_c8cab97c03.npy,LANG,LANG,WHO,who,,0.0,3.93,3.93,30.0,,,train,own recording (consented),1.0
+PERS_4b6b83a52c,PERSONAL,,,data\processed\personal\PERS_4b6b83a52c.npy,LANG,LANG,WHY,why,,0.0,4.03,4.03,30.0,,,train,own recording (consented),1.0
+PERS_ebd45b83fe,PERSONAL,,,data\processed\personal\PERS_ebd45b83fe.npy,LANG,LANG,WHY,why,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_78b5db6634,PERSONAL,,,data\processed\personal\PERS_78b5db6634.npy,LANG,LANG,WHY,why,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_303b799107,PERSONAL,,,data\processed\personal\PERS_303b799107.npy,LANG,LANG,WHY,why,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_8405fe2621,PERSONAL,,,data\processed\personal\PERS_8405fe2621.npy,LANG,LANG,WHY,why,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_1b2651996b,PERSONAL,,,data\processed\personal\PERS_1b2651996b.npy,LANG,LANG,WHY,why,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_0a8fb3fe09,PERSONAL,,,data\processed\personal\PERS_0a8fb3fe09.npy,LANG,LANG,WHY,why,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_876763046f,PERSONAL,,,data\processed\personal\PERS_876763046f.npy,LANG,LANG,WHY,why,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_e585e6c0ab,PERSONAL,,,data\processed\personal\PERS_e585e6c0ab.npy,LANG,LANG,ME,me,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_4f91016520,PERSONAL,,,data\processed\personal\PERS_4f91016520.npy,LANG,LANG,ME,me,,0.0,3.93,3.93,30.0,,,train,own recording (consented),1.0
+PERS_2a5cd9fae0,PERSONAL,,,data\processed\personal\PERS_2a5cd9fae0.npy,LANG,LANG,ME,me,,0.0,3.97,3.97,30.0,,,train,own recording (consented),1.0
+PERS_8550d3c4e4,PERSONAL,,,data\processed\personal\PERS_8550d3c4e4.npy,LANG,LANG,ME,me,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_09802a572d,PERSONAL,,,data\processed\personal\PERS_09802a572d.npy,LANG,LANG,ME,me,,0.0,3.97,3.97,30.0,,,train,own recording (consented),1.0
+PERS_4774d62a32,PERSONAL,,,data\processed\personal\PERS_4774d62a32.npy,LANG,LANG,ME,me,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_edd0985131,PERSONAL,,,data\processed\personal\PERS_edd0985131.npy,LANG,LANG,BYE,bye,,0.0,4.77,4.77,30.0,,,train,own recording (consented),1.0
+PERS_9a441a7b6a,PERSONAL,,,data\processed\personal\PERS_9a441a7b6a.npy,LANG,LANG,BYE,bye,,0.0,5.03,5.03,30.0,,,train,own recording (consented),1.0
+PERS_dbd35720e6,PERSONAL,,,data\processed\personal\PERS_dbd35720e6.npy,LANG,LANG,BYE,bye,,0.0,4.97,4.97,30.0,,,train,own recording (consented),1.0
+PERS_7f7286c45d,PERSONAL,,,data\processed\personal\PERS_7f7286c45d.npy,LANG,LANG,BYE,bye,,0.0,4.93,4.93,30.0,,,train,own recording (consented),1.0
+PERS_df02978ec2,PERSONAL,,,data\processed\personal\PERS_df02978ec2.npy,LANG,LANG,BYE,bye,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_22e11f509a,PERSONAL,,,data\processed\personal\PERS_22e11f509a.npy,LANG,LANG,BYE,bye,,0.0,4.93,4.93,30.0,,,train,own recording (consented),1.0
+PERS_807614b637,PERSONAL,,,data\processed\personal\PERS_807614b637.npy,LANG,LANG,SMART,smart,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_9b991b3cd1,PERSONAL,,,data\processed\personal\PERS_9b991b3cd1.npy,LANG,LANG,SMART,smart,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_70b368d03f,PERSONAL,,,data\processed\personal\PERS_70b368d03f.npy,LANG,LANG,SMART,smart,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_c7d8b7b451,PERSONAL,,,data\processed\personal\PERS_c7d8b7b451.npy,LANG,LANG,SMART,smart,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_9c143a3c34,PERSONAL,,,data\processed\personal\PERS_9c143a3c34.npy,LANG,LANG,SMART,smart,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_d7d0626d4a,PERSONAL,,,data\processed\personal\PERS_d7d0626d4a.npy,LANG,LANG,SMART,smart,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_0ba949214a,PERSONAL,,,data\processed\personal\PERS_0ba949214a.npy,LANG,LANG,SMART,smart,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_844b8baf6e,PERSONAL,,,data\processed\personal\PERS_844b8baf6e.npy,LANG,LANG,STUPID,stupid,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_2ec595ea5f,PERSONAL,,,data\processed\personal\PERS_2ec595ea5f.npy,LANG,LANG,STUPID,stupid,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_deb201a7d1,PERSONAL,,,data\processed\personal\PERS_deb201a7d1.npy,LANG,LANG,STUPID,stupid,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_b327eeb6a0,PERSONAL,,,data\processed\personal\PERS_b327eeb6a0.npy,LANG,LANG,STUPID,stupid,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_d58c2ea9ed,PERSONAL,,,data\processed\personal\PERS_d58c2ea9ed.npy,LANG,LANG,STUPID,stupid,,0.0,4.43,4.43,30.0,,,train,own recording (consented),1.0
+PERS_43ef96b99b,PERSONAL,,,data\processed\personal\PERS_43ef96b99b.npy,LANG,LANG,STUPID,stupid,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_b5d1f4920e,PERSONAL,,,data\processed\personal\PERS_b5d1f4920e.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_460d770057,PERSONAL,,,data\processed\personal\PERS_460d770057.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_9a4991a1da,PERSONAL,,,data\processed\personal\PERS_9a4991a1da.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,4.27,4.27,30.0,,,train,own recording (consented),1.0
+PERS_9617fbcef0,PERSONAL,,,data\processed\personal\PERS_9617fbcef0.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_078d916b4b,PERSONAL,,,data\processed\personal\PERS_078d916b4b.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,3.83,3.83,30.0,,,train,own recording (consented),1.0
+PERS_2d203dd421,PERSONAL,,,data\processed\personal\PERS_2d203dd421.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,3.93,3.93,30.0,,,train,own recording (consented),1.0
+PERS_4f4058b0a3,PERSONAL,,,data\processed\personal\PERS_4f4058b0a3.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_877039b464,PERSONAL,,,data\processed\personal\PERS_877039b464.npy,LANG,LANG,TODAY,today,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_c0717d394b,PERSONAL,,,data\processed\personal\PERS_c0717d394b.npy,LANG,LANG,TODAY,today,,0.0,4.67,4.67,30.0,,,train,own recording (consented),1.0
+PERS_bfbfb4feca,PERSONAL,,,data\processed\personal\PERS_bfbfb4feca.npy,LANG,LANG,TODAY,today,,0.0,4.13,4.13,30.0,,,train,own recording (consented),1.0
+PERS_3829475740,PERSONAL,,,data\processed\personal\PERS_3829475740.npy,LANG,LANG,TODAY,today,,0.0,4.33,4.33,30.0,,,train,own recording (consented),1.0
+PERS_b605b26bb4,PERSONAL,,,data\processed\personal\PERS_b605b26bb4.npy,LANG,LANG,TODAY,today,,0.0,3.67,3.67,30.0,,,train,own recording (consented),1.0
+PERS_8a4da2f45c,PERSONAL,,,data\processed\personal\PERS_8a4da2f45c.npy,LANG,LANG,TODAY,today,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_34f942dafb,PERSONAL,,,data\processed\personal\PERS_34f942dafb.npy,LANG,LANG,TODAY,today,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_2c74760d2b,PERSONAL,,,data\processed\personal\PERS_2c74760d2b.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.53,4.53,30.0,,,train,own recording (consented),1.0
+PERS_80be7bc646,PERSONAL,,,data\processed\personal\PERS_80be7bc646.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_9a169d0d9b,PERSONAL,,,data\processed\personal\PERS_9a169d0d9b.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_b95b1697fb,PERSONAL,,,data\processed\personal\PERS_b95b1697fb.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_b90159a8d6,PERSONAL,,,data\processed\personal\PERS_b90159a8d6.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_ab4c7ab0b7,PERSONAL,,,data\processed\personal\PERS_ab4c7ab0b7.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_de795bff45,PERSONAL,,,data\processed\personal\PERS_de795bff45.npy,LANG,LANG,NICE_TO_MEET_YOU,nice to meet you,,0.0,4.17,4.17,30.0,,,train,own recording (consented),1.0
+PERS_9b7e22038d,PERSONAL,,,data\processed\personal\PERS_9b7e22038d.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,3.8,3.8,30.0,,,train,own recording (consented),1.0
+PERS_29a7655c50,PERSONAL,,,data\processed\personal\PERS_29a7655c50.npy,LANG,LANG,YESTERDAY,yesterday,,0.0,3.87,3.87,30.0,,,train,own recording (consented),1.0
+PERS_4305bd559d,PERSONAL,,,data\processed\personal\PERS_4305bd559d.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_1886f3c13f,PERSONAL,,,data\processed\personal\PERS_1886f3c13f.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_b5f682d78e,PERSONAL,,,data\processed\personal\PERS_b5f682d78e.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_23d41c4e94,PERSONAL,,,data\processed\personal\PERS_23d41c4e94.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,4.67,4.67,30.0,,,train,own recording (consented),1.0
+PERS_08b2812bc4,PERSONAL,,,data\processed\personal\PERS_08b2812bc4.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,4.53,4.53,30.0,,,train,own recording (consented),1.0
+PERS_19648440d3,PERSONAL,,,data\processed\personal\PERS_19648440d3.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,4.73,4.73,30.0,,,train,own recording (consented),1.0
+PERS_a3e1e66a01,PERSONAL,,,data\processed\personal\PERS_a3e1e66a01.npy,LANG,LANG,GOOD_MORNING,good morning,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_e1beeda7cd,PERSONAL,,,data\processed\personal\PERS_e1beeda7cd.npy,LANG,LANG,WHAT,what,,0.0,3.93,3.93,30.0,,,train,own recording (consented),1.0
+PERS_209fa46bd2,PERSONAL,,,data\processed\personal\PERS_209fa46bd2.npy,LANG,LANG,WHAT,what,,0.0,3.73,3.73,30.0,,,train,own recording (consented),1.0
+PERS_fbb65b1562,PERSONAL,,,data\processed\personal\PERS_fbb65b1562.npy,LANG,LANG,OKAY,okay,,0.0,3.83,3.83,30.0,,,train,own recording (consented),1.0
+PERS_e71c3a6a64,PERSONAL,,,data\processed\personal\PERS_e71c3a6a64.npy,LANG,LANG,OKAY,okay,,0.0,3.93,3.93,30.0,,,train,own recording (consented),1.0
+PERS_8056db672a,PERSONAL,,,data\processed\personal\PERS_8056db672a.npy,LANG,LANG,OKAY,okay,,0.0,3.9,3.9,30.0,,,train,own recording (consented),1.0
+PERS_f6addc2aad,PERSONAL,,,data\processed\personal\PERS_f6addc2aad.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.4,4.4,30.0,,,train,own recording (consented),1.0
+PERS_941cd4fb32,PERSONAL,,,data\processed\personal\PERS_941cd4fb32.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.23,4.23,30.0,,,train,own recording (consented),1.0
+PERS_cc0b146927,PERSONAL,,,data\processed\personal\PERS_cc0b146927.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.8,4.8,30.0,,,train,own recording (consented),1.0
+PERS_5306736baa,PERSONAL,,,data\processed\personal\PERS_5306736baa.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.67,4.67,30.0,,,train,own recording (consented),1.0
+PERS_558bb0ea30,PERSONAL,,,data\processed\personal\PERS_558bb0ea30.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.63,4.63,30.0,,,train,own recording (consented),1.0
+PERS_1fff26f0be,PERSONAL,,,data\processed\personal\PERS_1fff26f0be.npy,LANG,LANG,ARE_YOU_OKAY,are you okay,,0.0,4.73,4.73,30.0,,,train,own recording (consented),1.0
+PERS_b827f7937d,PERSONAL,,,data\processed\personal\PERS_b827f7937d.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.07,4.07,30.0,,,train,own recording (consented),1.0
+PERS_18f128d47c,PERSONAL,,,data\processed\personal\PERS_18f128d47c.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_324228f9fc,PERSONAL,,,data\processed\personal\PERS_324228f9fc.npy,LANG,LANG,I_AM_FINE,i am fine,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_36f8abab75,PERSONAL,,,data\processed\personal\PERS_36f8abab75.npy,LANG,LANG,YOU,you,,0.0,4.0,4.0,30.0,,,train,own recording (consented),1.0
+PERS_79fc584528,PERSONAL,,,data\processed\personal\PERS_79fc584528.npy,LANG,LANG,YOU,you,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_6e997bb246,PERSONAL,,,data\processed\personal\PERS_6e997bb246.npy,LANG,LANG,YOU,you,,0.0,4.6,4.6,30.0,,,train,own recording (consented),1.0
+PERS_0ff8476760,PERSONAL,,,data\processed\personal\PERS_0ff8476760.npy,LANG,LANG,YOU,you,,0.0,4.57,4.57,30.0,,,train,own recording (consented),1.0
+PERS_1897f25d33,PERSONAL,,,data\processed\personal\PERS_1897f25d33.npy,LANG,LANG,YOU,you,,0.0,4.3,4.3,30.0,,,train,own recording (consented),1.0
+PERS_0e47716ea5,PERSONAL,,,data\processed\personal\PERS_0e47716ea5.npy,LANG,LANG,YOU,you,,0.0,4.5,4.5,30.0,,,train,own recording (consented),1.0
+PERS_d56ad81e2e,PERSONAL,,,data\processed\personal\PERS_d56ad81e2e.npy,LANG,LANG,WHICH,which,,0.0,4.03,4.03,30.0,,,train,own recording (consented),1.0
+PERS_69eba7c630,PERSONAL,,,data\processed\personal\PERS_69eba7c630.npy,LANG,LANG,WHICH,which,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_1037baf802,PERSONAL,,,data\processed\personal\PERS_1037baf802.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,4.73,4.73,30.0,,,train,own recording (consented),1.0
+PERS_9d48c9d96d,PERSONAL,,,data\processed\personal\PERS_9d48c9d96d.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,4.33,4.33,30.0,,,train,own recording (consented),1.0
+PERS_66f7c9a31e,PERSONAL,,,data\processed\personal\PERS_66f7c9a31e.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,4.43,4.43,30.0,,,train,own recording (consented),1.0
+PERS_14faf6a640,PERSONAL,,,data\processed\personal\PERS_14faf6a640.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,4.47,4.47,30.0,,,train,own recording (consented),1.0
+PERS_f00fcdd36b,PERSONAL,,,data\processed\personal\PERS_f00fcdd36b.npy,LANG,LANG,SMART,smart,,0.0,4.2,4.2,30.0,,,train,own recording (consented),1.0
+PERS_baa9a778e4,PERSONAL,,,data\processed\personal\PERS_baa9a778e4.npy,LANG,LANG,SMART,smart,,0.0,4.1,4.1,30.0,,,train,own recording (consented),1.0
+PERS_706f0f8901,PERSONAL,,,data\processed\personal\PERS_706f0f8901.npy,LANG,LANG,SMART,smart,,0.0,4.37,4.37,30.0,,,train,own recording (consented),1.0
+PERS_ced2b0a9a7,PERSONAL,,,data\processed\personal\PERS_ced2b0a9a7.npy,LANG,LANG,WHAT,what,,0.0,4.0,4.0,30.0,,,train,own recording (consented),1.0
+PERS_1b25b10c74,PERSONAL,,,data\processed\personal\PERS_1b25b10c74.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,4.7,4.7,30.0,,,train,own recording (consented),1.0
+PERS_637b2a0a3d,PERSONAL,,,data\processed\personal\PERS_637b2a0a3d.npy,LANG,LANG,GOOD_NIGHT,good night,,0.0,5.0,5.0,30.0,,,train,own recording (consented),1.0
+PERS_d371020156,PERSONAL,,,data\processed\personal\PERS_d371020156.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.3,2.3,30.0,,,train,own recording (consented),1.0
+PERS_cf27f7a6ba,PERSONAL,,,data\processed\personal\PERS_cf27f7a6ba.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.2,2.2,30.0,,,train,own recording (consented),1.0
+PERS_5e2ddc46eb,PERSONAL,,,data\processed\personal\PERS_5e2ddc46eb.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.5,2.5,30.0,,,train,own recording (consented),1.0
+PERS_c0cbb6c0f6,PERSONAL,,,data\processed\personal\PERS_c0cbb6c0f6.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.37,2.37,30.0,,,train,own recording (consented),1.0
+PERS_c7882e8517,PERSONAL,,,data\processed\personal\PERS_c7882e8517.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.47,2.47,30.0,,,train,own recording (consented),1.0
+PERS_2f5ac25b17,PERSONAL,,,data\processed\personal\PERS_2f5ac25b17.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.03,2.03,30.0,,,train,own recording (consented),1.0
+PERS_6a524ef190,PERSONAL,,,data\processed\personal\PERS_6a524ef190.npy,LANG,LANG,CAN_I_HAVE_SOME_WATER,can i have some water,,0.0,2.1,2.1,30.0,,,train,own recording (consented),1.0
+PERS_f0882fae5f,PERSONAL,,,data\processed\personal\PERS_f0882fae5f.npy,LANG,LANG,COFFEE,coffee,,0.0,2.27,2.27,30.0,,,train,own recording (consented),1.0
+PERS_c705c3c222,PERSONAL,,,data\processed\personal\PERS_c705c3c222.npy,LANG,LANG,COFFEE,coffee,,0.0,2.23,2.23,30.0,,,train,own recording (consented),1.0
+PERS_390c55d006,PERSONAL,,,data\processed\personal\PERS_390c55d006.npy,LANG,LANG,COFFEE,coffee,,0.0,2.13,2.13,30.0,,,train,own recording (consented),1.0
+PERS_fabad7ef91,PERSONAL,,,data\processed\personal\PERS_fabad7ef91.npy,LANG,LANG,COFFEE,coffee,,0.0,2.2,2.2,30.0,,,train,own recording (consented),1.0
+PERS_8bf0727931,PERSONAL,,,data\processed\personal\PERS_8bf0727931.npy,LANG,LANG,COFFEE,coffee,,0.0,2.23,2.23,30.0,,,train,own recording (consented),1.0
+PERS_f17feb14ed,PERSONAL,,,data\processed\personal\PERS_f17feb14ed.npy,LANG,LANG,COFFEE,coffee,,0.0,2.23,2.23,30.0,,,train,own recording (consented),1.0
+PERS_73f1d130c7,PERSONAL,,,data\processed\personal\PERS_73f1d130c7.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.3,2.3,30.0,,,train,own recording (consented),1.0
+PERS_5016ae63c5,PERSONAL,,,data\processed\personal\PERS_5016ae63c5.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.23,2.23,30.0,,,train,own recording (consented),1.0
+PERS_a7f7dec363,PERSONAL,,,data\processed\personal\PERS_a7f7dec363.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.37,2.37,30.0,,,train,own recording (consented),1.0
+PERS_d57b9ea5b9,PERSONAL,,,data\processed\personal\PERS_d57b9ea5b9.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.4,2.4,30.0,,,train,own recording (consented),1.0
+PERS_0042fb435e,PERSONAL,,,data\processed\personal\PERS_0042fb435e.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.27,2.27,30.0,,,train,own recording (consented),1.0
+PERS_1ecd10c93c,PERSONAL,,,data\processed\personal\PERS_1ecd10c93c.npy,LANG,LANG,CAN_I_GET_SOME_HELP,can i get some help,,0.0,2.33,2.33,30.0,,,train,own recording (consented),1.0

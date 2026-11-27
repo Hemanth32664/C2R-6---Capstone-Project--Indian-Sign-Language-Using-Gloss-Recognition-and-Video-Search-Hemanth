@@ -1,0 +1,44 @@
+{
+  "model": "lstm",
+  "split_mode": "official",
+  "warning": "OFFICIAL DATASET SPLIT - no signer IDs, so not signer-independent",
+  "test": {
+    "n": 256,
+    "top1_accuracy": 0.6015625,
+    "top5_accuracy": 0.93359375,
+    "top1_ci95": [
+      0.54296875,
+      0.66015625
+    ],
+    "macro_precision": 0.5771023302938196,
+    "macro_recall": 0.5852330293819655,
+    "macro_f1": 0.5377460010438733,
+    "ece": 0.06426701406412606
+  },
+  "test_ece_before_calibration": 0.16297219143804262,
+  "val": {
+    "n": 125,
+    "top1_accuracy": 0.648,
+    "top5_accuracy": 0.952,
+    "top1_ci95": [
+      0.56,
+      0.728
+    ],
+    "macro_precision": 0.524468085106383,
+    "macro_recall": 0.5851063829787234,
+    "macro_f1": 0.5296099290780142,
+    "ece": 0.11362526099819074
+  },
+  "temperature": 0.6401963466198584,
+  "per_signer_test_accuracy": {
+    "unknown": 0.6015625
+  },
+  "resources": {
+    "train_seconds": 105.15,
+    "latency_ms_per_clip": 1.29,
+    "model_mb": 3.139,
+    "parameters": 783392
+  },
+  "n_classes": 94,
+  "seed": 42
+}

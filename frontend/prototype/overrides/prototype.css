@@ -1,0 +1,9 @@
+/* ---- prototype additions ---- */
+.proto-bar { background: #0f3d75; color: #fff; padding: 8px 24px; font-size: 0.9rem; line-height: 1.45; }
+.proto-bar code { background: rgba(255, 255, 255, 0.15); padding: 0 4px; border-radius: 4px; }
+html[data-contrast="high"] .proto-bar { background: #000; border-bottom: 2px solid #ffd400; }
+.proto-stage { background: #10161f; }
+.proto-idle { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: #cbd5e1; }
+.proto-pick { margin: 8px 0 0; }
+.proto-pick select { max-width: 100%; }
+@media (max-width: 520px) { .proto-bar, header { padding-left: 16px; padding-right: 16px; } }

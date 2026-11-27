@@ -1,0 +1,15 @@
+{
+  "model": "transformer",
+  "model_kwargs": {},
+  "n_classes": 95,
+  "num_frames": 32,
+  "feature_dim": 225,
+  "datasets": [
+    "INCLUDE",
+    "PERSONAL"
+  ],
+  "split_mode": "personal",
+  "drop_lower_body": true,
+  "base_model": "transformer_webcam",
+  "created": "2026-11-27T04:28:36.258394+00:00"
+}

@@ -1,0 +1,17 @@
+# Signs the app uses: the 15 signs of the Sign guide (frontend/src/signGuides.js).
+# Recognition, the gloss list, search and Teach signs are limited to these. Other data is kept on disk.
+# Add a gloss here (and to the guide) to enable it again; set LANG70_ALL_SIGNS=1 to use the full vocabulary.
+YES
+NO
+GOOD
+BYE
+STOP
+WATER
+SORRY
+THANK_YOU
+HELLO
+NAMASTE
+GOOD_MORNING
+GOOD_NIGHT
+HOW_ARE_YOU
+WHAT_ARE_YOU_DOING

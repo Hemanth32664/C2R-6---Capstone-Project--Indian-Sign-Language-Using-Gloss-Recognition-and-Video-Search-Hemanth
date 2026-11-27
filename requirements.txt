@@ -1,0 +1,37 @@
+# Core (tested versions in brackets)
+numpy>=1.26            # [2.4]
+pandas>=2.1            # [3.0]
+scipy>=1.11            # [1.17]
+scikit-learn>=1.4      # [1.8]
+opencv-python-headless>=4.9
+matplotlib>=3.8
+joblib>=1.3
+pyarrow>=14            # reads the INCLUDE split files (Parquet) from Hugging Face
+
+# Landmarks. Either works (see docs/TROUBLESHOOTING.md):
+#   mediapipe==0.10.14  -> legacy Holistic API, no model download, needs numpy<2 on some platforms
+#   mediapipe>=0.10.30  -> Tasks API; run scripts/download_mediapipe_models.py once
+mediapipe>=0.10.14,!=1.0.1   # 1.0.1 aborts on macOS (Metal "Service is unavailable", mediapipe issue #6356)
+
+# Deep learning (Models A-D). Install the build for your machine from https://pytorch.org
+torch>=2.2
+torchvision>=0.17      # only for scripts/extract_rgb_features.py
+
+# Search
+faiss-cpu>=1.8         # optional: a NumPy index is used automatically if missing
+
+# Backend
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+sqlalchemy>=2.0
+pydantic>=2.6
+psycopg[binary]>=3.1   # only for PostgreSQL
+
+# Optional NLP
+# transformers>=4.40 datasets>=2.18 sacrebleu>=2.4 sentencepiece   # gloss-to-text seq2seq
+# sentence-transformers>=2.7                                       # neural semantic search
+
+# Tests
+pytest>=8
+httpx>=0.27
